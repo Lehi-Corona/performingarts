@@ -1,0 +1,17 @@
+/* NAVIGATION STUFF GOES HERE  */
+nav {
+    ul { 
+    flex-direction: row;
+    justify-content: center;
+    }
+    ul li a {
+        padding: 0.6 1rem;
+    }
+    ul li a:hover {
+        text-decoration: underline 2px $accentColor;
+    }
+}
+
+section {
+    grid-template-columns: 1fr 1fr;
+}

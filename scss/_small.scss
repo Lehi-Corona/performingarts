@@ -1,0 +1,152 @@
+/* Prevent adjustments of font size after orientation changes in IE on Windows Phone and in iOS.  */
+html {
+    -webkit-text-size-adjust: 100%;
+    -ms-text-size-adjust: 100%;
+}
+
+/*  Apply a natural box layout model to all elements  */
+* {
+    -moz-box-sizing: border-box;
+    -webkit-box-sizing: border-box;
+    box-sizing: border-box;
+} // end all elements
+
+
+// body //
+body {
+    font-family: $defaultFont;
+    font-weight: $lightWeight;
+    min-width: 320px;
+}
+
+
+// header // 
+#headerWrapper {border-bottom: 1px solid $greyColor;}
+header {
+    display: grid;
+    grid-template-columns: 50px auto auto;
+    column-gap: $gutter;
+    align-items: center;
+    padding: .5rem $gutter;
+    span {
+        font-size: 1.6rem;
+        font-weight: $lightWeight;
+        color: $primaryColor;
+    }
+}
+
+.phone {
+    justify-self: end;
+    a {
+        color: $primaryColor;
+        font-weight: 900;
+        text-decoration: none;
+    }
+}
+// end header
+
+
+// nav // 
+#navWrapper {
+    background-color: $primaryColor;
+}
+
+nav {
+    ul {
+        display: flex;
+        flex-direction: column; // SMALL = vertical
+        margin: 0;
+        padding: 0;
+    }
+
+    ul li {
+        list-style: none;
+        width: 100%;
+    }
+
+    ul li a {
+        display: block;
+        width: 100%;
+        color: $greyColor;
+        text-decoration: none;
+        padding: 0.8rem $gutter;
+        text-align: center;
+    }
+
+    ul li.active a {
+        background-color: rgba(255, 255, 255, 0.85);
+        color: $primaryColor;
+        border-radius: 0;
+    }
+}
+
+
+// main // 
+main {
+    h1 {
+        padding: 1rem $gutter .5rem $gutter;
+        font-size: 2rem;
+        color: $secondaryColor;
+        font-weight: $lightWeight
+    }
+    p {
+        padding: .5rem $gutter;
+        color: #333;
+        line-height: $leading;
+    }
+}
+
+section {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap:1.5rem;
+    padding: 1rem $gutter;
+}
+section div {
+    background-color: $greyColor;
+    border-radius: 12px;
+    overflow: hidden;
+    width: 100%;
+    padding: 1rem $gutter;
+    box-shadow: 0 12px 28px rgba(0,0,0,0.1);
+    img {
+        width: 100%;
+        height: auto;
+    }
+}
+
+h2 {
+    font-size: 1.25rem;
+    text-align: center;
+    font-weight: $normalWeight;
+    padding: 0.75rem 1rem;
+    margin: 0;
+    background-color: $primaryColor;
+    color: white;
+}
+
+.show-date {
+    text-align: center;
+    font-size: 0.9rem;
+    color: $secondaryColor;
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+}
+
+// end main
+
+
+
+// footer // 
+#footerWrapper {
+    background-color: $primaryColor
+} // end footer wrapper
+
+footer {
+    font-size: .85rem;
+    padding: 1rem $gutter;
+    color: $greyColor;
+    text-align: center;
+    line-height: $leading;
+    a {color: $greyColor;}
+}// end footer
